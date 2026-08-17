@@ -1,0 +1,186 @@
+:root.tou-preset-simple,
+:root.tou-preset-simple-serif {
+  --slidev-theme-primary: #105ca4;
+  --slidev-theme-font-sans: Arial, Helvetica, sans-serif;
+  --slidev-theme-font-serif: Arial, Helvetica, sans-serif;
+  --spl-font-family: Arial, Helvetica, sans-serif;
+  --spl-deco: #6f8496;
+  --spl-chapter-muted: #8b959e;
+  --spl-chapter-track: #9aa6b1;
+  --spl-chapter-track-alt: #87949f;
+
+  .slidev-layout {
+    padding: 36px 84px 68px;
+  }
+
+  .slidev-layout, .tou-layer {
+    font-family: var(--spl-font-family) !important;
+    font-size: 25px;
+
+    h1, h2, h3, h4, h5, h6 {
+      color: var(--slidev-theme-primary);
+    }
+
+    strong, b {
+      color: var(--slidev-theme-primary);
+    }
+
+    /* h2 is the slide title (subslide-preamble in typst): 1.2em bold */
+    h2 {
+      font-size: 1.2em;
+      font-weight: 600;
+      margin-bottom: 1.2em;
+    }
+
+    /* h1 is the section heading: slightly larger */
+    h1 {
+      font-size: 1.4em;
+    }
+
+    h6 {
+      text-transform: none;
+    }
+
+    a {
+      color: var(--slidev-theme-primary);
+    }
+
+    blockquote {
+      border-left-color: var(--slidev-theme-primary);
+      background: #edf1f4;
+      color: var(--slidev-theme-neutralDarkest);
+      padding: 0.55em 0.8em;
+    }
+
+    thead {
+      background: #edf1f4;
+    }
+  }
+
+  .slidev-layout *:not(.katex, .katex *), .tou-layer * {
+    font-family: var(--spl-font-family) !important;
+  }
+}
+
+:root.tou-preset-simple-serif {
+  --slidev-theme-font-sans: Georgia, "Times New Roman", "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+  --slidev-theme-font-serif: Georgia, "Times New Roman", "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+  --spl-font-family: Georgia, "Times New Roman", "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+}
+
+:root.tou-preset-simple .slidev-layout .tou-figure,
+:root.tou-preset-simple-serif .slidev-layout .tou-figure {
+  margin: 0 0 0 1.2em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  justify-content: center;
+}
+
+:root.tou-preset-simple .slidev-layout .tou-figure img,
+:root.tou-preset-simple-serif .slidev-layout .tou-figure img {
+  max-width: 100%;
+  max-height: 380px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+:root.tou-preset-simple .slidev-layout .tou-figure figcaption,
+:root.tou-preset-simple-serif .slidev-layout .tou-figure figcaption {
+  margin-top: 0.5em;
+  font-size: 0.6em;
+  color: var(--spl-deco);
+  text-align: center;
+}
+
+:root.tou-preset-simple .slidev-layout .tou-figure-row,
+:root.tou-preset-simple-serif .slidev-layout .tou-figure-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2em;
+  margin-top: 0.6em;
+}
+
+:root.tou-preset-simple .slidev-layout .tou-figure-row .tou-figure,
+:root.tou-preset-simple-serif .slidev-layout .tou-figure-row .tou-figure {
+  margin: 0;
+  height: auto;
+}
+
+:root.tou-preset-simple .slidev-layout .tou-figure-row .tou-figure img,
+:root.tou-preset-simple-serif .slidev-layout .tou-figure-row .tou-figure img {
+  max-height: 300px;
+}
+
+:root.tou-preset-simple .slidev-layout .tou-figure-big,
+:root.tou-preset-simple-serif .slidev-layout .tou-figure-big {
+  margin: 0;
+  height: auto;
+}
+
+:root.tou-preset-simple .slidev-layout .tou-figure-big img,
+:root.tou-preset-simple-serif .slidev-layout .tou-figure-big img {
+  max-height: 400px;
+  width: auto;
+}
+
+:is(:root.tou-preset-simple, :root.tou-preset-simple-serif) .slidev-layout {
+  .tou-quote {
+    margin: 0.6em 0 1.2em;
+    padding: 0.6em 1.2em;
+    border-left: 6px solid var(--slidev-theme-primary);
+    background: #edf1f4;
+  }
+  .tou-quote-text {
+    margin: 0;
+    font-size: 1.25em;
+    font-weight: 600;
+    color: var(--slidev-theme-primary);
+    line-height: 1.35;
+  }
+  .tou-quote-source {
+    margin: 0.4em 0 0;
+    font-size: 0.7em;
+    color: var(--spl-deco);
+  }
+  .tou-big-number {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6em;
+    margin-top: 0.4em;
+  }
+  .tou-big-number-value {
+    font-size: 3.2em;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--slidev-theme-primary);
+  }
+  .tou-big-number-label {
+    font-size: 0.9em;
+    color: var(--slidev-theme-neutralDarkest);
+  }
+  .tou-references {
+    margin: 0;
+    padding-left: 2.4em;
+    font-size: 0.72em;
+    line-height: 1.5;
+    list-style: none;
+    counter-reset: tou-ref;
+  }
+  .tou-references li {
+    position: relative;
+    margin-bottom: 0.55em;
+    counter-increment: tou-ref;
+  }
+  .tou-references li::before {
+    content: "[" counter(tou-ref) "]";
+    position: absolute;
+    left: -2.4em;
+    width: 2em;
+    text-align: right;
+  }
+  .katex-display {
+    margin: 0.5em 0;
+  }
+}

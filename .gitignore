@@ -1,0 +1,8 @@
+node_modules
+dist
+.tmp
+.DS_Store
+*.log
+.agents
+.claude
+skills-lock.json
