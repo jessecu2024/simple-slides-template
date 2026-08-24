@@ -55,6 +55,15 @@ layout: section
 
 Every `layout: section` slide becomes a chapter in the progress bar and the Contents page.
 
+## PowerPoint Edition
+
+Prefer PowerPoint? The same templates are available as `.pptx` files in [`powerpoint/`](./powerpoint/):
+
+- `powerpoint/simple.pptx` — Arial edition
+- `powerpoint/simple-serif.pptx` — Georgia edition
+
+Each deck contains all 23 example slides (cover, contents, figures, comparison, code, tables, equations, key message, summary, IEEE-style references) with the chapter progress bar drawn on every content slide. Duplicate the slide that matches the layout you need and replace the content.
+
 ## Development
 
 ```bash
